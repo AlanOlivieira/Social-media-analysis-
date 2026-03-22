@@ -1,0 +1,19 @@
+post_id,author_id,group_id,content,created_at,visibility
+p1,u1,g1,Alguem ja terminou o modelo de requisitos do projeto da disciplina?,2026-03-10T09:15:00,group
+p2,u2,g3,"Montei uma playlist so com hits pop de 2010 pra ca, alguem quer o link?",2026-03-10T11:00:00,group
+p3,u3,g2,"Saiu uma vaga de estagio backend em Fortaleza, posso compartilhar aqui?",2026-03-10T13:40:00,group
+p4,u5,g4,"Hoje tem prova do lider no BBB, quem voces acham que leva?",2026-03-10T18:20:00,group
+p5,u4,g5,"Estou testando uma interface em React com cards e filtros, ficou bem melhor do que eu esperava.",2026-03-11T08:30:00,group
+p6,u7,g6,"Consegui importar CSV no Neo4j Aura e gerar o grafo, depois mando o passo a passo.",2026-03-11T10:00:00,group
+p7,u6,g2,Voces preferem Python com pandas ou Power BI para analise inicial de dados?,2026-03-11T14:15:00,group
+p8,u8,g3,Qual album pop voces mais ouviram esse mes?,2026-03-11T16:45:00,group
+p9,u9,g6,Modelagem em grafo para rede social faz muito sentido por causa das conexoes entre usuarios.,2026-03-11T19:10:00,group
+p10,u10,g2,Dica rapida: atualizem o LinkedIn de voces com projetos e certificados.,2026-03-12T09:00:00,group
+p11,u11,g5,"Estou com duvida em useEffect e renderizacao condicional, alguem pode ajudar?",2026-03-12T12:20:00,group
+p12,u12,g1,A monitoria de engenharia de software abriu inscricao. Vale muito a pena tentar.,2026-03-12T15:00:00,group
+p13,u1,g6,Usei grafos para um sistema de recomendacao musical e achei a visualizacao muito boa.,2026-03-12T17:30:00,group
+p14,u2,g3,"Bad Bunny e Taylor Swift dominaram minha semana, sem condicoes.",2026-03-12T20:10:00,group
+p15,u5,g4,"BBB esse ano esta rendendo muito meme, todo dia aparece um favorito novo.",2026-03-13T10:40:00,group
+p16,u3,g1,Alguem topa estudar banco de dados depois da aula?,2026-03-13T14:05:00,group
+p17,u6,g2,Fiz um dashboard simples para analisar engajamento em rede social e ficou interessante.,2026-03-13T18:00:00,group
+p18,u4,g5,React com TypeScript esta me salvando muito na organizacao dos componentes.,2026-03-13T20:35:00,group

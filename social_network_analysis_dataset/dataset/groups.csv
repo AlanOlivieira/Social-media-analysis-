@@ -1,0 +1,7 @@
+group_id,name,description,category
+g1,UFC Russas - Engenharia de Software,"Students discuss classes, projects and opportunities related to Software Engineering at UFC Russas",Education
+g2,Comunidade TI Ceara,"General community for technology, internships, events and career tips in Ceara",Technology
+g3,Pop & Playlists,"Group for discussing pop music, playlists and favorite artists",Entertainment
+g4,BBB Comentarios,"Community for live comments, opinions and memes about BBB",Entertainment
+g5,React e Front-end,"Community focused on React, front-end projects and UI discussions",Technology
+g6,Neo4j e Grafos,"Space for graph databases, Cypher queries and use cases with Neo4j",Technology

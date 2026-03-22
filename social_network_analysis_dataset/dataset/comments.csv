@@ -1,0 +1,19 @@
+comment_id,user_id,post_id,content,created_at
+c1,u3,p1,Eu terminei a parte dos casos de uso ontem.,2026-03-10T09:50:00
+c2,u12,p1,Posso mandar um modelo depois da aula.,2026-03-10T10:12:00
+c3,u8,p2,"Eu quero, manda o link da playlist!",2026-03-10T11:18:00
+c4,u10,p3,"Compartilha sim, isso ajuda muita gente.",2026-03-10T14:15:00
+c5,u2,p4,Acho que a prova vai ter uma vitoria inesperada.,2026-03-10T18:40:00
+c6,u1,p5,"Ficou bonito demais, principalmente a parte dos filtros.",2026-03-11T09:05:00
+c7,u9,p6,"Manda mesmo, import no Aura sempre gera duvidas.",2026-03-11T10:32:00
+c8,u6,p7,"Para comecar rapido, pandas. Depois visualizacao fica mais livre.",2026-03-11T14:40:00
+c9,u2,p8,No meu caso foi o album da Taylor sem duvidas.,2026-03-11T17:05:00
+c10,u1,p9,"Exatamente, rede social em grafo fica muito natural.",2026-03-11T19:36:00
+c11,u6,p10,Projeto bem descrito faz diferenca no LinkedIn.,2026-03-12T09:24:00
+c12,u4,p11,"Te ajudo, depois te mando um exemplo.",2026-03-12T12:40:00
+c13,u10,p12,Monitoria agrega muito.,2026-03-12T15:25:00
+c14,u7,p13,Grafo para recomendacao combina demais com musica.,2026-03-12T17:52:00
+c15,u5,p14,Minha semana tambem foi bem assim.,2026-03-12T20:28:00
+c16,u9,p16,"Topo sim, principalmente para revisar modelagem.",2026-03-13T14:28:00
+c17,u1,p17,Dashboard com engajamento fica otimo para esse tema.,2026-03-13T18:42:00
+c18,u11,p18,TypeScript ajuda demais a evitar erro bobo.,2026-03-13T20:48:00

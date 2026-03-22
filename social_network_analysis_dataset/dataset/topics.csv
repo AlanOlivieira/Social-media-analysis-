@@ -1,0 +1,11 @@
+topic_id,name,description
+t1,Software Engineering,"Methods, requirements, architecture and software projects"
+t2,Neo4j,"Graph databases, Cypher and graph modeling"
+t3,React,Front-end development with React and component-based interfaces
+t4,Pop Music,"Pop artists, songs, playlists and live performances"
+t5,BBB,"Big Brother Brasil discussions, memes and participants"
+t6,UFC,"University life, classes, professors and opportunities at UFC"
+t7,Data Science,"Data analysis, machine learning and dashboards"
+t8,Career in Tech,"Internships, interviews, CVs and professional development"
+t9,Database,"SQL, NoSQL, data modeling and persistence"
+t10,Backend,"APIs, Node.js, Java, architecture and server-side development"
